@@ -8,7 +8,7 @@ I study International Information Systems at TH Augsburg and work with Python an
 
 **[PrecisionFit | Predicting friction force in telescopic crowns](https://github.com/mohamedyousry846/3D-Manufacturing-ML)** · I used taper angle and wall height to predict mean initial friction force. I prepared the specimen-level dataset and compared linear regression, ridge regression, random forest, and XGBoost using MAE and RMSE.
 
-**Hospital management database** · I helped design a SQL Server schema for patients, doctors, appointments, and departments. We used joins, subqueries, and views to query relationships across the database.
+**[Hospital management database](https://github.com/mohamedyousry846/hospital-management-database)** · I helped design a SQL Server schema for patients, doctors, appointments, and departments. We used joins, subqueries, and views to query relationships across the database.
 
 **Java inventory management** · I helped build a desktop application for creating, viewing, updating, and deleting product records through a graphical interface backed by a database.
 
