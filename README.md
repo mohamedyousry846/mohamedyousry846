@@ -10,7 +10,7 @@ I study International Information Systems at TH Augsburg and work with Python an
 
 **[Hospital management database](https://github.com/mohamedyousry846/hospital-management-database)** · I helped design a SQL Server schema for patients, doctors, appointments, and departments. We used joins, subqueries, and views to query relationships across the database.
 
-**Java inventory management** · I helped build a desktop application for creating, viewing, updating, and deleting product records through a graphical interface backed by a database.
+**[Java inventory management](https://github.com/mohamedyousry846/java-inventory-management)** · I helped connect the desktop interface to the database in a university team project. This reconstruction uses Swing, JDBC, and H2 to track stock, update prices, and calculate inventory value.
 
 ## Training and certification
 
